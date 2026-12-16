@@ -17,13 +17,17 @@ math-modeling-python/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── examples/        # 可直接运行的示例脚本
-│   └── least_squares.py
-├── models/          # 模型实现（拟合、优化、预测、评价等）
+├── examples/                  # 可直接运行的示例脚本
+│   ├── least_squares.py       # 最小二乘拟合
+│   ├── interpolation.py       # 插值：拉格朗日 vs 三次样条
+│   ├── clustering.py          # 聚类：K-means
+│   ├── interpolation_result.png   # 插值示例输出图
+│   └── clustering_result.png     # 聚类示例输出图
+├── models/                    # 模型实现（拟合、优化、预测、评价等）
 │   └── __init__.py
-├── data/            # 数据集
+├── data/                      # 数据集
 │   └── .gitkeep
-└── utils/           # 通用工具函数
+└── utils/                     # 通用工具函数
     └── __init__.py
 ```
 
@@ -40,11 +44,15 @@ math-modeling-python/
 
 ## 快速开始
 
-运行最小二乘拟合示例：
+运行示例（在仓库根目录执行）：
 
 ```bash
-python examples/least_squares.py
+python examples/least_squares.py    # 最小二乘拟合
+python examples/interpolation.py    # 插值：拉格朗日 vs 三次样条
+python examples/clustering.py       # 聚类：K-means
 ```
+
+每个示例会在 `examples/` 下生成对应的 `_result.png` 结果图。
 
 ## 学习路线
 
