@@ -1,0 +1,60 @@
+# math-modeling-python
+
+Python 数学建模学习与实践仓库。整理常用库、算法模型、示例脚本与数据集，随学随记、开箱即用。
+
+## 环境配置
+
+```bash
+python -m venv .venv
+source .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+## 目录结构
+
+```
+math-modeling-python/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── examples/        # 可直接运行的示例脚本
+│   └── least_squares.py
+├── models/          # 模型实现（拟合、优化、预测、评价等）
+│   └── __init__.py
+├── data/            # 数据集
+│   └── .gitkeep
+└── utils/           # 通用工具函数
+    └── __init__.py
+```
+
+## 常用库
+
+| 库 | 用途 |
+| --- | --- |
+| NumPy | 数值计算、矩阵运算 |
+| SciPy | 优化、插值、统计、信号处理 |
+| Pandas | 数据清洗与表格分析 |
+| Matplotlib | 绘图与可视化 |
+| SymPy | 符号数学、公式推导 |
+| scikit-learn | 机器学习建模 |
+
+## 快速开始
+
+运行最小二乘拟合示例：
+
+```bash
+python examples/least_squares.py
+```
+
+## 学习路线
+
+1. 数据处理：NumPy / Pandas
+2. 可视化：Matplotlib
+3. 经典算法：插值、拟合、优化（SciPy）
+4. 统计分析：回归、假设检验
+5. 机器学习建模：scikit-learn
+6. 综合：论文写作与模型评价
+
+## License
+
+暂无。
