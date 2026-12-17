@@ -20,9 +20,12 @@ math-modeling-python/
 ├── examples/                  # 可直接运行的示例脚本
 │   ├── least_squares.py       # 最小二乘拟合
 │   ├── interpolation.py       # 插值：拉格朗日 vs 三次样条
+│   ├── runge_phenomenon.py    # 龙格现象：等距 vs 切比雪夫节点
 │   ├── clustering.py          # 聚类：K-means
 │   ├── interpolation_result.png   # 插值示例输出图
-│   └── clustering_result.png     # 聚类示例输出图
+│   ├── clustering_result.png     # 聚类示例输出图
+│   ├── runge_comparison.png      # 龙格现象对比图
+│   └── runge_error_curve.png     # 龙格现象误差曲线
 ├── models/                    # 模型实现（拟合、优化、预测、评价等）
 │   └── __init__.py
 ├── data/                      # 数据集
@@ -47,12 +50,13 @@ math-modeling-python/
 运行示例（在仓库根目录执行）：
 
 ```bash
-python examples/least_squares.py    # 最小二乘拟合
-python examples/interpolation.py    # 插值：拉格朗日 vs 三次样条
-python examples/clustering.py       # 聚类：K-means
+python examples/least_squares.py       # 最小二乘拟合
+python examples/interpolation.py       # 插值：拉格朗日 vs 三次样条
+python examples/runge_phenomenon.py    # 龙格现象：等距 vs 切比雪夫节点
+python examples/clustering.py          # 聚类：K-means
 ```
 
-每个示例会在 `examples/` 下生成对应的 `_result.png` 结果图。
+每个示例会在 `examples/` 下生成对应的结果图（`*_result.png` 或 `runge_*.png`）。
 
 ## 学习路线
 
