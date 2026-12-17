@@ -43,3 +43,6 @@ Thumbs.db
 # 运行时产物
 *.log
 *.tmp
+
+# 预览工具临时文件
+*.miora
