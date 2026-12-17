@@ -24,13 +24,19 @@ math-modeling-python/
 │   ├── clustering.py             # 聚类：K-means
 │   ├── polynomial_fit.py         # 多项式拟合：欠拟合 / 合适 / 过拟合
 │   ├── linear_regression.py      # 多元线性回归：正规方程 + 岭回归
+│   ├── gradient_descent.py       # 梯度下降：学习率影响 + 回归求解
+│   ├── genetic_algorithm.py      # 遗传算法：Rastrigin 最小化
 │   ├── interpolation_result.png     # 插值示例输出图
 │   ├── clustering_result.png        # 聚类示例输出图
 │   ├── runge_comparison.png         # 龙格现象对比图
 │   ├── runge_error_curve.png        # 龙格现象误差曲线
 │   ├── polynomial_fit_result.png    # 多项式拟合曲线对比
 │   ├── polynomial_error_curve.png   # 阶数-误差曲线
-│   └── linear_regression_result.png # 回归结果图
+│   ├── linear_regression_result.png # 回归结果图
+│   ├── gradient_descent_paths.png   # 梯度下降路径与学习率对比
+│   ├── gradient_descent_regression.png # GD 求解线性回归
+│   ├── genetic_algorithm_convergence.png # GA vs 随机搜索收敛曲线
+│   └── genetic_algorithm_population.png  # GA 种群收敛分布图
 ├── models/                    # 模型实现（拟合、优化、预测、评价等）
 │   └── __init__.py
 ├── data/                      # 数据集
@@ -61,9 +67,11 @@ python examples/runge_phenomenon.py    # 龙格现象：等距 vs 切比雪夫�
 python examples/clustering.py          # 聚类：K-means
 python examples/polynomial_fit.py      # 多项式拟合：欠拟合 / 合适 / 过拟合
 python examples/linear_regression.py   # 多元线性回归：正规方程 + 岭回归
+python examples/gradient_descent.py    # 梯度下降：学习率影响 + 回归求解
+python examples/genetic_algorithm.py   # 遗传算法：Rastrigin 函数最小化
 ```
 
-每个示例会在 `examples/` 下生成对应的结果图（`*_result.png`、`runge_*.png`、`polynomial_*.png`）。
+每个示例会在 `examples/` 下生成对应的结果图。
 
 ## 学习路线
 
